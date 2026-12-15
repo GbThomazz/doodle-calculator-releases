@@ -9,9 +9,6 @@ Escreva contas à mão na tela e veja o resultado na hora. O Doodle Calculator f
   <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v1.0.0-Android.apk">
     <img src="https://img.shields.io/badge/BAIXAR_APK_(ANDROID)-2563EB?style=for-the-badge" alt="Baixar para Android" height="36" />
   </a>
-  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v1.0.0-Windows.zip">
-    <img src="https://img.shields.io/badge/BAIXAR_PARA_WINDOWS_(.ZIP)-3F3F46?style=for-the-badge" alt="Baixar para Windows" height="36" />
-  </a>
 </p>
 
 ## O que tem na versão 1.0.0
@@ -26,7 +23,6 @@ Escreva contas à mão na tela e veja o resultado na hora. O Doodle Calculator f
 
 - **No PC ou celular sem instalar nada:** clique em **Acessar no Navegador** acima.
 - **No Android:** baixe o arquivo `.apk` no botão azul e abra para instalar. Quando sair uma nova versão, o próprio aplicativo avisa dentro da tela.
-- **No Windows:** baixe o `.zip`, extraia a pasta e execute o `doodle_calculator.exe`.
 
 ## Sugestões e relatos de erro
 
