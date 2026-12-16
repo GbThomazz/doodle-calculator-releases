@@ -6,18 +6,18 @@ Escreva contas à mão na tela e veja o resultado na hora. O Doodle Calculator f
   <a href="https://doodle-calculador.web.app">
     <img src="https://img.shields.io/badge/ACESSAR_NO_NAVEGADOR_(PC_E_CELULAR)-18181B?style=for-the-badge" alt="Acessar no Navegador" height="36" />
   </a>
-  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v1.0.3-Android.apk">
+  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.1.0-Android.apk">
     <img src="https://img.shields.io/badge/BAIXAR_APK_(ANDROID)-2563EB?style=for-the-badge" alt="Baixar para Android" height="36" />
   </a>
 </p>
 
-## O que tem na versão 1.0.3
+## O que tem na versão 2.1.0
 
-- **Escrita à mão livre:** reconheça operações básicas, frações, potências, raízes, logaritmos, trigonometria e símbolos (#, $, π) escrevendo direto na tela.
-- **Passo a passo em dois modos:** escolha entre a resolução direta ou a explicação detalhada de cada etapa.
-- **Gráficos e equações:** visualize funções em gráfico interativo e resolva equações sem sair da folha.
-- **Ferramentas extras:** calculadora financeira, conversor de unidades, histórico com busca e múltiplas folhas.
-- **Tema claro e escuro:** interface limpa pensada para longas sessões de uso, com correções de estabilidade e avisos aprimorados.
+- **Abas de folhas (Modo Caderno):** crie (`+`), alterne, renomeie e exclua múltiplas folhas independentes na barra superior, cada uma com seus próprios traços, zoom e histórico de desfazer/refazer salvos localmente.
+- **Exportar passo a passo em PNG:** salve ou compartilhe a resolução completa em imagem limpa no tema atual do app (download direto na Web e compartilhamento nativo no Android).
+- **Sistemas 2×2 empilhados e porcentagem direta:** escreva duas equações com `x` e `y` uma abaixo da outra para resolver sistemas 2×2 localmente, e calcule porcentagens diretas como `15% de 240`, `20% + 100` e `200 - 15%`.
+- **Resolver contas por foto (100% offline):** fotografe, selecione da galeria, cole com `Ctrl+V` ou arraste uma imagem na Web para recortar e resolver equações localmente, sem APIs externas.
+- **Escrita à mão livre, gráficos e ferramentas extras:** funções, frações, potências, raízes, logaritmos, trigonometria, símbolos (`#`, `$`, `π`), calculadora financeira, conversor de unidades e tema claro/escuro.
 
 ## Como instalar
 
