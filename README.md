@@ -6,18 +6,18 @@ Escreva contas à mão na tela e veja o resultado na hora. O Doodle Calculator f
   <a href="https://doodle-calculador.web.app">
     <img src="https://img.shields.io/badge/ACESSAR_NO_NAVEGADOR_(PC_E_CELULAR)-18181B?style=for-the-badge" alt="Acessar no Navegador" height="36" />
   </a>
-  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.1.0-Android.apk">
+  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.2.0-Android.apk">
     <img src="https://img.shields.io/badge/BAIXAR_APK_(ANDROID)-2563EB?style=for-the-badge" alt="Baixar para Android" height="36" />
   </a>
 </p>
 
-## O que tem na versão 2.1.0
+## O que tem na versão 2.2.0
 
-- **Abas de folhas (Modo Caderno):** crie (`+`), alterne, renomeie e exclua múltiplas folhas independentes na barra superior, cada uma com seus próprios traços, zoom e histórico de desfazer/refazer salvos localmente.
-- **Exportar passo a passo em PNG:** salve ou compartilhe a resolução completa em imagem limpa no tema atual do app (download direto na Web e compartilhamento nativo no Android).
-- **Sistemas 2×2 empilhados e porcentagem direta:** escreva duas equações com `x` e `y` uma abaixo da outra para resolver sistemas 2×2 localmente, e calcule porcentagens diretas como `15% de 240`, `20% + 100` e `200 - 15%`.
-- **Resolver contas por foto (100% offline):** fotografe, selecione da galeria, cole com `Ctrl+V` ou arraste uma imagem na Web para recortar e resolver equações localmente, sem APIs externas.
-- **Escrita à mão livre, gráficos e ferramentas extras:** funções, frações, potências, raízes, logaritmos, trigonometria, símbolos (`#`, `$`, `π`), calculadora financeira, conversor de unidades e tema claro/escuro.
+- **Gráficos 2D interativos na folha:** escreva funções de `x` para inserir gráficos direto no canvas com zoom, arraste, inspeção de coordenadas `(x, y)`, raízes, extremos e pontos de interseção.
+- **Embelezar (Ink-to-Math) e Geometria Interativa:** converta a escrita manual em tipografia matemática limpa (com Desfazer/Refazer) e endireite triângulos, retângulos e círculos desenhados à mão com ações rápidas de área, perímetro, circunferência e Pitágoras.
+- **Sistemas 2×2/3×3, Matrizes e Unidades:** resolva sistemas lineares empilhados, opere matrizes (soma, subtração, produto, transposta e determinante 2×2/3×3) e calcule diretamente com unidades (`mm`, `cm`, `m`, `km`, `g`, `kg`, `s`, `min`, `h`, `m/s`, `km/h`, `°C`, `°F`, `K`).
+- **Sincronização na Nuvem (Web ↔ Android) e Exportar PDF/PNG:** sincronize suas folhas offline-first entre navegador e Android e exporte em PNG de alta resolução com recorte automático ou PDF organizado.
+- **Modo Foto mais preciso (100% offline):** leitura aprimorada de multiplicações verticais (`8 × 4`), ponto central (`4 · 5`), traços finos, PNGs transparentes e recorte limpo na Web.
 
 ## Como instalar
 
