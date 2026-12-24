@@ -9,16 +9,16 @@ Escreva contas à mão na tela e veja o resultado na hora. O Doodle Calculator f
   <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-Setup.exe">
     <img src="https://img.shields.io/badge/BAIXAR_PARA_WINDOWS_(.EXE)-3F3F46?style=for-the-badge" alt="Baixar para Windows" height="36" />
   </a>
-  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.2.4-Android.apk">
+  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.2.5-Android.apk">
     <img src="https://img.shields.io/badge/BAIXAR_APK_(ANDROID)-2563EB?style=for-the-badge" alt="Baixar para Android" height="36" />
   </a>
 </p>
 
-## O que tem na versão 2.2.4
+## O que tem na versão 2.2.5
 
-- **Login com Google nativo no Windows Desktop:** fluxo OAuth 2.0 via navegador do sistema + retorno local integrado ao Firebase Auth, corrigindo a falha no login Google para PC.
-- **Ícone em alta definição no Windows:** novo `app_icon.ico` multi-resolução (`16` a `256 px`) com cantos arredondados anti-aliased e fundo transparente limpo na Área de Trabalho e Barra de Tarefas.
-- **Instalador único e auto-update silencioso:** `DoodleCalculator-Setup.exe` com atualização automática silenciosa (`/SILENT /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS`), builds ofuscados (Windows e Android) e carregamento Web com CanvasKit local.
+- **Correções e privacidade:** tradução corrigida no botão `+` de novas folhas (PT-BR, EN e DE), reforço de privacidade no painel administrativo e estabilidade no fluxo de login Google no Windows Desktop.
+- **Windows Desktop nativo (`DoodleCalculator-Setup.exe`):** login com Google integrado via navegador, ícone em alta definição com transparência limpa e atualização automática silenciosa (`/SILENT /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS`).
+- **Blindagem de produção:** builds Windows e Android ofuscados com remoção de símbolos e carregamento Web offline-first com CanvasKit embutido localmente.
 
 ## Como instalar
 
