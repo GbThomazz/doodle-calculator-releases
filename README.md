@@ -9,16 +9,16 @@ Escreva contas à mão na tela e veja o resultado na hora. O Doodle Calculator f
   <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-Setup.exe">
     <img src="https://img.shields.io/badge/BAIXAR_PARA_WINDOWS_(.EXE)-3F3F46?style=for-the-badge" alt="Baixar para Windows" height="36" />
   </a>
-  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.2.3-Android.apk">
+  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.2.4-Android.apk">
     <img src="https://img.shields.io/badge/BAIXAR_APK_(ANDROID)-2563EB?style=for-the-badge" alt="Baixar para Android" height="36" />
   </a>
 </p>
 
-## O que tem na versão 2.2.3
+## O que tem na versão 2.2.4
 
-- **Instalador único para Windows Desktop (`DoodleCalculator-Setup.exe`):** aplicativo nativo para PC com instalação simples em um clique (sem precisar de privilégios de administrador), atualização automática silenciosa integrada via GitHub Releases, sincronização na nuvem (Web ↔ Android ↔ Windows) e Modo Foto 100% offline.
-- **Blindagem de produção e segurança:** builds Windows e Android ofuscados com separação de símbolos, R8/ProGuard ativo no Android, logs de debug desativados em produção e regras de segurança reforçadas no servidor.
-- **Tudo das versões 2.2.1 e 2.2.0:** Modo Foto (Beta) 100% offline reformulado, carregamento Web blindado com CanvasKit local, Gráficos 2D interativos, Embelezar (Ink-to-Math), Geometria Interativa, Sistemas 2×2/3×3, Matrizes, Cálculo com Unidades e Exportação em PNG/PDF.
+- **Login com Google nativo no Windows Desktop:** fluxo OAuth 2.0 via navegador do sistema + retorno local integrado ao Firebase Auth, corrigindo a falha no login Google para PC.
+- **Ícone em alta definição no Windows:** novo `app_icon.ico` multi-resolução (`16` a `256 px`) com cantos arredondados anti-aliased e fundo transparente limpo na Área de Trabalho e Barra de Tarefas.
+- **Instalador único e auto-update silencioso:** `DoodleCalculator-Setup.exe` com atualização automática silenciosa (`/SILENT /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS`), builds ofuscados (Windows e Android) e carregamento Web com CanvasKit local.
 
 ## Como instalar
 
