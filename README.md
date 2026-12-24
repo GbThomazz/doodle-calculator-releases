@@ -9,16 +9,17 @@ Escreva contas à mão na tela e veja o resultado na hora. O Doodle Calculator f
   <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-Setup.exe">
     <img src="https://img.shields.io/badge/BAIXAR_PARA_WINDOWS_(.EXE)-3F3F46?style=for-the-badge" alt="Baixar para Windows" height="36" />
   </a>
-  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.2.5-Android.apk">
+  <a href="https://github.com/GbThomazz/doodle-calculator-releases/releases/latest/download/DoodleCalculator-v2.2.6-Android.apk">
     <img src="https://img.shields.io/badge/BAIXAR_APK_(ANDROID)-2563EB?style=for-the-badge" alt="Baixar para Android" height="36" />
   </a>
 </p>
 
-## O que tem na versão 2.2.5
+## O que tem na versão 2.2.6
 
-- **Correções e privacidade:** tradução corrigida no botão `+` de novas folhas (PT-BR, EN e DE), reforço de privacidade no painel administrativo e estabilidade no fluxo de login Google no Windows Desktop.
-- **Windows Desktop nativo (`DoodleCalculator-Setup.exe`):** login com Google integrado via navegador, ícone em alta definição com transparência limpa e atualização automática silenciosa (`/SILENT /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS`).
-- **Blindagem de produção:** builds Windows e Android ofuscados com remoção de símbolos e carregamento Web offline-first com CanvasKit embutido localmente.
+- **Divisão à mão (÷ e :):** reconhecimento de ÷ e : preservando frações empilhadas, com precedência correta, Passo a Passo limpo, aviso imediato de divisão por zero e botão ÷ em Editar Equação.
+- **Funções matemáticas e correção rápida:** reconhecimento aprimorado de log, ln, sen/sin, cos, 	an e π com debounce inteligente e menu rápido para substituir símbolos ou grupos em 1 toque.
+- **Nova tela de Ajuda:** guia minimalista em 4 seções curtas cobrindo gestos rápidos, escrita e correção, notação suportada e fórmulas prontas.
+- **Windows Desktop nativo (DoodleCalculator-Setup.exe):** login com Google integrado via navegador, ícone em alta definição com transparência limpa e atualização automática silenciosa.
 
 ## Como instalar
 
